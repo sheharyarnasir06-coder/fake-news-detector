@@ -47,6 +47,15 @@ Interpretation:
 
 The model correctly classified `1181` out of `1267` testing articles.
 
+### Classification Metrics
+
+| Class | Precision | Recall | F1-score | Support |
+|---|---:|---:|---:|---:|
+| FAKE | 0.92 | 0.95 | 0.93 | 633 |
+| REAL | 0.95 | 0.92 | 0.93 | 634 |
+
+The model performs well on both classes. It detected most fake articles while keeping false accusations relatively low.
+
 ## How the Project Works
 
 ```text

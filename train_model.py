@@ -3,7 +3,7 @@ from sklearn.model_selection import train_test_split
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import SGDClassifier
-from sklearn.metrics import accuracy_score, confusion_matrix
+from sklearn.metrics import accuracy_score, confusion_matrix , classification_report
 import joblib
 
 
@@ -120,3 +120,18 @@ models_folder = Path("saved_models")
 models_folder.mkdir(exist_ok=True)
 joblib.dump(model, models_folder / "model.pkl")
 joblib.dump(vectorizer, models_folder / "vectorizer.pkl")
+
+wrong_predictions = (y_test != predictions).sum()
+
+print("\nNumber of incorrect predictions:", wrong_predictions)
+print("Total testing articles:", len(y_test))
+
+print("\nClassification report:")
+print(
+    classification_report(
+        y_test,
+        predictions,
+        labels=["FAKE", "REAL"],
+        target_names=["FAKE", "REAL"],
+    )
+)
