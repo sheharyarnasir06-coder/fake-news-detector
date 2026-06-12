@@ -1,4 +1,9 @@
 # Fake News Detector
+## Live Demo
+
+Try the deployed application here:
+
+[Open the Fake News Detector](https://fake-news-detector-xq6x5knadvfjvhqonx8rpe.streamlit.app/)
 
 A beginner-friendly machine-learning project that classifies the writing pattern of a news article as **REAL-like** or **FAKE-like**.
 
@@ -216,18 +221,6 @@ Through this project, I learned how to:
 * save and reload trained ML components
 * create a basic Streamlit interface
 * clearly explain the limitations of an ML model
-
-## Future Improvements
-
-Possible improvements include:
-
-* comparing multiple classification algorithms
-* adding precision, recall, and F1-score metrics
-* testing the model on additional datasets
-* improving text preprocessing
-* adding support for batch predictions
-* deploying the Streamlit app online
-* improving the interface design
 
 ## Author
 
